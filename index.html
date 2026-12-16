@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080b20">
 
-<title>Lucky Haryana | Sports Analysis</title>
+<title>Lucky Haryana | Cricket Analysis</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -161,57 +161,118 @@ body::before {
     color: #e7edff;
 }
 
-.sports-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 9px;
-}
+/* CRICKET FEATURE CARD */
 
-.sport {
+.cricket-arena {
+    position: relative;
+    padding: 16px 13px;
+    border-radius: 17px;
+    background: linear-gradient(120deg, rgba(35,110,255,.17), rgba(34,255,180,.07));
+    border: 1px solid rgba(87,178,255,.3);
     text-align: center;
-    padding: 12px 3px;
-    border-radius: 14px;
-    background: linear-gradient(145deg, rgba(55,115,255,.16), rgba(151,73,255,.10));
-    border: 1px solid rgba(117,158,255,.25);
-    transition: .3s;
+    overflow: hidden;
 }
 
-.sport-icon {
-    font-size: 25px;
+.cricket-arena::before {
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background: rgba(0,220,255,.12);
+    filter: blur(50px);
+    right: -30px;
+    top: -50px;
+}
+
+.arena-icon {
+    font-size: 37px;
     display: block;
-    margin-bottom: 6px;
+    margin-bottom: 7px;
 }
 
-.sport-name {
-    font-size: 10px;
+.arena-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 15px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.arena-subtitle {
+    color: #9bb7e9;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-top: 6px;
+}
+
+/* UNIQUE HIGHLIGHTS */
+
+.highlight-heading {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
     font-weight: 800;
-    letter-spacing: 1px;
+    letter-spacing: 1.5px;
+    color: #dceaff;
+    margin: 18px 0 11px;
+    text-align: center;
 }
 
-.highlights {
+.insight-list {
     display: grid;
-    grid-template-columns: 1fr 1fr;
     gap: 9px;
-    margin-top: 17px;
 }
 
-.highlight {
+.insight-item {
     display: flex;
     align-items: center;
-    gap: 8px;
-    padding: 11px 9px;
-    border-radius: 12px;
-    background: rgba(255,255,255,.045);
-    border: 1px solid rgba(255,255,255,.09);
-    font-size: 10px;
-    font-weight: 700;
-    color: #e0e9ff;
+    gap: 12px;
+    padding: 11px 12px;
+    border-radius: 13px;
+    background: linear-gradient(100deg, rgba(55,115,255,.12), rgba(255,255,255,.035));
+    border: 1px solid rgba(117,158,255,.20);
+    transition: .3s;
     animation: highlightGlow 3s ease-in-out infinite alternate;
 }
 
-.highlight span {
-    font-size: 17px;
+.insight-icon {
+    width: 37px;
+    height: 37px;
+    min-width: 37px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    background: rgba(73,155,255,.14);
+    border: 1px solid rgba(100,180,255,.2);
+    font-size: 19px;
 }
+
+.insight-content {
+    flex: 1;
+}
+
+.insight-title {
+    font-size: 11px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: .4px;
+}
+
+.insight-desc {
+    font-size: 9px;
+    color: #9fb4da;
+    margin-top: 4px;
+    line-height: 1.4;
+}
+
+.insight-arrow {
+    font-size: 17px;
+    color: #64caff;
+    font-weight: 800;
+}
+
+/* BOTTOM INFO */
 
 .info-text {
     text-align: center;
@@ -220,6 +281,8 @@ body::before {
     color: #a9b9dc;
     margin: 16px 5px 14px;
 }
+
+/* JOIN BUTTON */
 
 .join-btn {
     position: relative;
@@ -288,6 +351,8 @@ body::before {
     text-transform: uppercase;
 }
 
+/* ANIMATIONS */
+
 @keyframes buttonPulse {
     0%, 100% {
         box-shadow: 0 0 14px rgba(65,170,255,.3);
@@ -312,6 +377,8 @@ body::before {
     to { border-color: rgba(117,158,255,.42); }
 }
 
+/* MOBILE RESPONSIVE */
+
 @media (max-width: 360px) {
     .main-card {
         padding: 19px 14px 14px;
@@ -326,18 +393,18 @@ body::before {
         font-size: 25px;
     }
 
-    .highlight {
-        font-size: 9px;
-        padding: 10px 6px;
-    }
-
     .divider {
         margin: 13px 0;
+    }
+
+    .insight-item {
+        padding: 9px;
     }
 }
 
 </style>
-   <!-- Meta Pixel Code -->
+
+<!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -350,10 +417,14 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 fbq('init', '3373523656192216');
 fbq('track', 'PageView');
 </script>
-<noscript><img height="1" width="1" style="display:none"
+
+<noscript>
+<img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=3373523656192216&ev=PageView&noscript=1"
-/></noscript>
+/>
+</noscript>
 <!-- End Meta Pixel Code -->
+
 </head>
 
 <body>
@@ -363,7 +434,7 @@ src="https://www.facebook.com/tr?id=3373523656192216&ev=PageView&noscript=1"
     <div class="top-line">
         <div class="live-badge">
             <span class="live-dot"></span>
-            SPORTS INTELLIGENCE HUB
+            CRICKET INTELLIGENCE HUB
         </div>
     </div>
 
@@ -377,54 +448,97 @@ src="https://www.facebook.com/tr?id=3373523656192216&ev=PageView&noscript=1"
 
     <div class="divider"></div>
 
-    <h2 class="section-heading">⚡ OUR SPORTS ARENA</h2>
+    <h2 class="section-heading">🏏 THE CRICKET ARENA</h2>
 
-    <div class="sports-grid">
+    <div class="cricket-arena">
 
-        <div class="sport">
-            <span class="sport-icon">🏏</span>
-            <span class="sport-name">CRICKET</span>
+        <span class="arena-icon">🏏</span>
+
+        <div class="arena-title">
+            CRICKET UNIVERSE
         </div>
 
-        <div class="sport">
-            <span class="sport-icon">⚽</span>
-            <span class="sport-name">FOOTBALL</span>
-        </div>
-
-        <div class="sport">
-            <span class="sport-icon">🎾</span>
-            <span class="sport-name">TENNIS</span>
+        <div class="arena-subtitle">
+            MATCH INSIGHTS • GAME BREAKDOWN • RESEARCH
         </div>
 
     </div>
 
-    <div class="highlights">
+    <h2 class="highlight-heading">
+        ⚡ OUR ANALYSIS ECOSYSTEM
+    </h2>
 
-        <div class="highlight">
-            <span>📊</span>
-            Match Analysis
+    <div class="insight-list">
+
+        <div class="insight-item">
+            <div class="insight-icon">📊</div>
+
+            <div class="insight-content">
+                <div class="insight-title">
+                    MATCH INTELLIGENCE
+                </div>
+
+                <div class="insight-desc">
+                    Detailed match insights & game breakdowns
+                </div>
+            </div>
+
+            <div class="insight-arrow">›</div>
         </div>
 
-        <div class="highlight">
-            <span>🧠</span>
-            Strategic Insights
+        <div class="insight-item">
+            <div class="insight-icon">🎯</div>
+
+            <div class="insight-content">
+                <div class="insight-title">
+                    TEAM & PLAYER ANALYSIS
+                </div>
+
+                <div class="insight-desc">
+                    Team combinations, player form & performance
+                </div>
+            </div>
+
+            <div class="insight-arrow">›</div>
         </div>
 
-        <div class="highlight">
-            <span>📈</span>
-            Trading Insights
+        <div class="insight-item">
+            <div class="insight-icon">📈</div>
+
+            <div class="insight-content">
+                <div class="insight-title">
+                    CRICKET TRADING INSIGHTS
+                </div>
+
+                <div class="insight-desc">
+                    Match trends & data-oriented observations
+                </div>
+            </div>
+
+            <div class="insight-arrow">›</div>
         </div>
 
-        <div class="highlight">
-            <span>🔥</span>
-            Sports Updates
+        <div class="insight-item">
+            <div class="insight-icon">🧠</div>
+
+            <div class="insight-content">
+                <div class="insight-title">
+                    STRATEGIC GAME RESEARCH
+                </div>
+
+                <div class="insight-desc">
+                    Match situations, tactics & cricket updates
+                </div>
+            </div>
+
+            <div class="insight-arrow">›</div>
         </div>
 
     </div>
 
     <p class="info-text">
-        Explore match insights, team analysis, player performance
-        and sports-related research — all in one community.
+        Explore cricket match insights, team combinations,
+        player performance and research — all in one community.
     </p>
 
     <a class="join-btn"
@@ -438,7 +552,7 @@ src="https://www.facebook.com/tr?id=3373523656192216&ev=PageView&noscript=1"
     </a>
 
     <p class="bottom-note">
-        Stay Informed • Analyse Smart • Understand The Game
+        Stay Informed • Analyse Smart • Understand Cricket
     </p>
 
     <footer class="agency">
